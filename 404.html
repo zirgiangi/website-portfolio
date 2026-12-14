@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagina non trovata · Gian Gabriele Zironi</title>
+<meta name="robots" content="noindex">
+<!-- GitHub Pages serve questa pagina da qualsiasi percorso: i link sono assoluti -->
+<base href="/website-portfolio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var d = document.documentElement, l = null;
+  try { l = localStorage.getItem("lang"); } catch (e) {}
+  if (l !== "it" && l !== "en") { var b = navigator.language || "it"; l = /^en/i.test(b) ? "en" : "it"; }
+  d.lang = l;
+  var n = navigator, p = (n.userAgentData && n.userAgentData.platform) || n.platform || "";
+  var apple = /mac|iphone|ipad|ipod/i.test(p) || /iPhone|iPad|iPod|Macintosh/.test(n.userAgent);
+  d.classList.add(apple ? "is-apple" : "no-sf");
+  if (!apple) { var k = document.createElement("link"); k.rel = "stylesheet"; k.href = "fonts/inter.css"; document.head.appendChild(k); }
+})();
+</script>
+<link rel="stylesheet" href="fonts/unbounded.css">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/i18n.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body class="no-js" data-own-meta="true">
+<main id="main">
+  <section class="notfound">
+    <div class="wrap">
+      <img src="img/me/bubble-school.png" width="160" height="186" alt="" style="width:96px;margin:0 auto var(--s-3)">
+      <h1 class="title" data-i18n-html="404.title"><span class="t-pieno">Pagina</span><br>Non trovata</h1>
+      <p data-i18n="404.text">Forse l'ho spostata, forse non è mai esistita. In ogni caso, i progetti sono di qua</p>
+      <a class="btn btn--primary" href="index.html#progetti" data-i18n="404.cta">Torna al portfolio</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Progetto · Gian Gabriele Zironi</title>
+<meta name="description" content="Un progetto di Gian Gabriele Zironi, designer di Bologna">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gian Gabriele Zironi">
+<meta property="og:title" content="Gian Gabriele Zironi · Portfolio di design">
+<meta property="og:description" content="Calma Collection, Hojki e Xens: tre progetti di industrial design">
+<meta property="og:url" content="https://zirgiangi.github.io/website-portfolio/">
+<meta property="og:image" content="https://zirgiangi.github.io/website-portfolio/img/og/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/me/memoji-avatar.png">
+<script>
+(function () {
+  var d = document.documentElement, l = null;
+  try { l = localStorage.getItem("lang"); } catch (e) {}
+  if (l !== "it" && l !== "en") {
+    var b = (navigator.languages && navigator.languages[0]) || navigator.language || "it";
+    l = /^en/i.test(b) ? "en" : "it";
+  }
+  d.lang = l;
+  if (l !== "it") d.classList.add("i18n-pending");
+  var n = navigator, p = (n.userAgentData && n.userAgentData.platform) || n.platform || "";
+  var apple = /mac|iphone|ipad|ipod/i.test(p) || /iPhone|iPad|iPod|Macintosh/.test(n.userAgent);
+  d.classList.add(apple ? "is-apple" : "no-sf");
+  if (!apple) { var k = document.createElement("link"); k.rel = "stylesheet"; k.href = "fonts/inter.css"; document.head.appendChild(k); }
+})();
+</script>
+<link rel="stylesheet" href="fonts/unbounded.css">
+<link rel="stylesheet" href="css/style.css">
+
+<script defer src="js/i18n.js"></script>
+<script defer src="js/projects.js"></script>
+<script defer src="js/main.js"></script>
+<script defer src="js/lightbox.js"></script>
+<!-- interazioni dedicate: un file per progetto -->
+<script defer src="js/widgets/calma.js"></script>
+<script defer src="js/widgets/hojki.js"></script>
+<script defer src="js/widgets/xens.js"></script>
+<script defer src="js/project.js"></script>
+</head>
+<body class="no-js" data-own-meta="true">
+<a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <nav class="nav glass" data-i18n-attr="aria-label:nav.label" aria-label="Navigazione principale">
+    <a class="nav__brand" href="index.html" data-i18n-attr="aria-label:nav.home">Zironi <span>Design</span></a>
+    <div class="nav__links" id="nav-links">
+      <a href="index.html#chi-sono" data-i18n="nav.about">Chi sono</a>
+      <a href="index.html#progetti" aria-current="true" data-i18n="nav.projects">Progetti</a>
+      <a href="index.html#percorso" data-i18n="nav.path">Percorso</a>
+      <a href="index.html#skill" data-i18n="nav.skills">Skill</a>
+      <a href="index.html#contatti" data-i18n="nav.contact">Contatti</a>
+    </div>
+    <div class="lang" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Lingua">
+      <span class="lang__thumb" aria-hidden="true"></span>
+      <button type="button" data-lang="it" lang="it" aria-label="Italiano" aria-pressed="true">IT</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+    <button class="nav__menu" type="button" aria-controls="nav-links" aria-expanded="false" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><span></span></button>
+  </nav>
+</header>
+
+<!-- il contenuto lo scrive project.js leggendo projects.js -->
+<main id="main"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h2 class="footer__title" data-i18n="footer.explore">Esplora</h2>
+        <ul>
+          <li><a href="index.html#chi-sono" data-i18n="nav.about">Chi sono</a></li>
+          <li><a href="index.html#progetti" data-i18n="nav.projects">Progetti</a></li>
+          <li><a href="index.html#percorso" data-i18n="nav.path">Percorso</a></li>
+          <li><a href="index.html#skill" data-i18n="nav.skills">Skill</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__title" data-i18n="footer.contacts">Contatti</h2>
+        <ul>
+          <li><button type="button" data-copy-email data-i18n-attr="aria-label:contact.copyAria">Email</button></li>
+          <li><a href="https://www.linkedin.com/in/gian-gabriele-zironi-5238451a9/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/zironidesign/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__title" data-i18n="footer.studio">ZRNSTUDIO</h2>
+        <ul>
+          <li><a href="https://zirgiangi.github.io/zrnstudio-stampa-3d/" data-i18n="footer.print">Stampa 3D</a></li>
+          <li data-i18n="footer.place">Pianoro, Bologna</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span data-i18n="footer.copy">© 2026 Gian Gabriele Zironi</span>
+      <span data-i18n="footer.made">Fatto a mano, senza framework</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

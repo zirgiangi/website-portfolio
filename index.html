@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gian Gabriele Zironi · Portfolio di design</title>
+<meta name="description" content="Portfolio di Gian Gabriele Zironi, designer di Bologna: Calma Collection, Hojki e Xens. Industrial design, modellazione 3D e rendering">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://zirgiangi.github.io/website-portfolio/">
+<link rel="alternate" hreflang="it" href="https://zirgiangi.github.io/website-portfolio/">
+<link rel="alternate" hreflang="en" href="https://zirgiangi.github.io/website-portfolio/">
+
+<!-- Anteprima quando condividi il link -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gian Gabriele Zironi">
+<meta property="og:title" content="Gian Gabriele Zironi · Portfolio di design">
+<meta property="og:description" content="Ciao! Mi chiamo Gian Gabriele Zironi e faccio “il design” 😁 Calma Collection, Hojki e Xens">
+<meta property="og:url" content="https://zirgiangi.github.io/website-portfolio/">
+<meta property="og:image" content="https://zirgiangi.github.io/website-portfolio/img/og/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Memoji di Gian Gabriele che saluta, accanto ai suoi tre progetti">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/me/memoji-avatar.png">
+
+<!-- Lingua e caratteri, prima di disegnare la pagina -->
+<script>
+(function () {
+  var d = document.documentElement, l = null;
+  try { l = localStorage.getItem("lang"); } catch (e) {}
+  if (l !== "it" && l !== "en") {
+    var b = (navigator.languages && navigator.languages[0]) || navigator.language || "it";
+    l = /^en/i.test(b) ? "en" : "it"; // prima visita: lingua del browser, italiano come riserva
+  }
+  d.lang = l;
+  if (l !== "it") d.classList.add("i18n-pending"); // l'HTML è in italiano: evito il lampo
+  var n = navigator, p = (n.userAgentData && n.userAgentData.platform) || n.platform || "";
+  var apple = /mac|iphone|ipad|ipod/i.test(p) || /iPhone|iPad|iPod|Macintosh/.test(n.userAgent);
+  d.classList.add(apple ? "is-apple" : "no-sf");
+  if (!apple) { var k = document.createElement("link"); k.rel = "stylesheet"; k.href = "fonts/inter.css"; document.head.appendChild(k); }
+})();
+</script>
+<link rel="stylesheet" href="fonts/unbounded.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="img/me/memoji-ciao.png">
+
+<script defer src="js/i18n.js"></script>
+<script defer src="js/projects.js"></script>
+<script defer src="js/main.js"></script>
+<script defer src="js/home.js"></script>
+</head>
+<body class="no-js">
+<a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
+<div class="progress" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <nav class="nav glass" data-i18n-attr="aria-label:nav.label" aria-label="Navigazione principale">
+    <a class="nav__brand" href="#top" data-i18n-attr="aria-label:nav.home">Zironi <span>Design</span></a>
+    <div class="nav__links" id="nav-links">
+      <a href="#chi-sono" data-i18n="nav.about">Chi sono</a>
+      <a href="#progetti" data-i18n="nav.projects">Progetti</a>
+      <a href="#percorso" data-i18n="nav.path">Percorso</a>
+      <a href="#skill" data-i18n="nav.skills">Skill</a>
+      <a href="#contatti" data-i18n="nav.contact">Contatti</a>
+    </div>
+    <div class="lang" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Lingua">
+      <span class="lang__thumb" aria-hidden="true"></span>
+      <button type="button" data-lang="it" lang="it" aria-label="Italiano" aria-pressed="true">IT</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+    <button class="nav__menu" type="button" aria-controls="nav-links" aria-expanded="false" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><span></span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap hero__grid">
+      <div>
+        <span class="eyebrow" data-reveal data-i18n="hero.eyebrow">Portfolio 2025/2026</span>
+        <h1 class="bubble" data-reveal style="--d:60ms" data-i18n="hero.bubble">Ciao! Mi chiamo Gian Gabriele Zironi e faccio “il design”</h1>
+        <p class="hero__sub" data-reveal style="--d:120ms" data-i18n="hero.sub">Industrial designer di Bologna. Tre progetti, tanti prototipi e qualche iPod da trovare</p>
+        <div class="btns" data-reveal style="--d:180ms">
+          <a class="btn btn--primary" href="#progetti" data-i18n="hero.ctaProjects">Guarda i progetti</a>
+          <a class="btn btn--ghost" href="#contatti" data-i18n="hero.ctaWrite">Scrivimi</a>
+        </div>
+      </div>
+      <div class="hero__media" data-reveal style="--d:120ms">
+        <!-- Memoji in 3D: si inclina verso il cursore (o con lo scroll sul telefono). Clic = saltello -->
+        <div class="memoji">
+          <button class="memoji__btn" type="button" data-i18n-attr="aria-label:hero.memojiAlt">
+            <span class="memoji__layer" aria-hidden="true">
+              <span class="memoji__shadow"></span>
+              <span class="memoji__disc"></span>
+              <span class="memoji__img"><img src="img/me/memoji-ciao.png" width="720" height="720" alt="" data-i18n-attr="alt:hero.memojiAlt" fetchpriority="high"></span>
+              <span class="memoji__react"><img src="img/me/bubble-smile.png" width="160" height="220" alt=""></span>
+            </span>
+          </button>
+        </div>
+        <p class="memoji__hint" data-i18n="hero.memojiHint">Muovi il cursore: ti segue</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. CHI SONO ============ -->
+  <section class="section about" id="chi-sono" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <span class="eyebrow" data-i18n="about.eyebrow">Chi sono</span>
+        <h2 class="title" id="about-title" data-i18n-html="about.title"><span class="t-pieno">Designer</span><br>Curioso, ma selettivo</h2>
+      </div>
+      <div class="about__grid">
+        <div class="badge" data-reveal>
+          <div class="badge__swing">
+            <span class="badge__clip" aria-hidden="true"></span>
+            <div class="badge__card glass">
+              <img class="badge__face" src="img/me/memoji-wink.png" width="222" height="283" loading="lazy" alt="La mia Memoji che fa l'occhiolino, sul badge" data-i18n-attr="alt:about.badgeAlt">
+              <p class="badge__name">Gian Gabriele <span>Zironi</span></p>
+              <p class="badge__role"><span data-i18n="about.badgeRole">Industrial Designer</span> · <span data-i18n="about.badgeCity">Pianoro, Bologna</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="about__bio" data-reveal style="--d:80ms">
+          <p data-i18n="about.bio1">Sono un designer di Bologna (presto con una sola torre). Appena uscito da un percorso bello e tosto: Salesiani, BigRock e ora ISIA Firenze</p>
+          <p data-i18n="about.bio2">Castiglioni direbbe “serve curiosità”: io ce l'ho, ma selettiva. Zero calcio e motori; sì al design elettronico vintage. In particolare colleziono PC d'epoca e sono a caccia dei primi iPod: certe icone non invecchiano mai</p>
+          <div class="specs">
+            <div class="spec glass"><span class="spec__label" data-i18n="about.specBase">Base</span><span class="spec__value" data-i18n="about.specBaseV">Bologna</span></div>
+            <div class="spec glass"><span class="spec__label" data-i18n="about.specStudy">Studio</span><span class="spec__value" data-i18n="about.specStudyV">ISIA Firenze</span></div>
+            <div class="spec glass"><span class="spec__label" data-i18n="about.specHunt">A caccia di</span><span class="spec__value" data-i18n="about.specHuntV">iPod 1ª gen</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. PROGETTI ============ -->
+  <section class="section" id="progetti" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <span class="eyebrow" data-i18n="projects.eyebrow">Progetti</span>
+        <h2 class="title" id="projects-title" data-i18n-html="projects.title"><span class="t-pieno">Tre progetti</span><br>Zero riempitivi</h2>
+      </div>
+      <!-- filtri e card generati da home.js leggendo projects.js -->
+      <div class="filters" role="group" data-i18n-attr="aria-label:projects.filterLabel" data-reveal></div>
+      <p class="filters__count" aria-live="polite"></p>
+      <ul class="grid" id="project-grid"></ul>
+    </div>
+  </section>
+
+  <!-- ============ 4. FORMAZIONE ED ESPERIENZE ============ -->
+  <section class="section" id="percorso" aria-labelledby="path-title">
+    <div class="wrap">
+      <div class="path__head">
+        <div class="section__head" data-reveal style="margin-bottom:0">
+          <span class="eyebrow" data-i18n="path.eyebrow">Formazione ed esperienze</span>
+          <h2 class="title" id="path-title" data-i18n-html="path.title"><span class="t-pieno">Da dove vengo</span><br>In breve</h2>
+        </div>
+        <p class="hint" data-i18n="path.hint">Tocca una voce per i dettagli</p>
+      </div>
+      <div class="path" style="margin-top:var(--s-5)">
+        <span class="path__line" aria-hidden="true"></span>
+        <ol id="path-list"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. SKILL ============ -->
+  <section class="section skills" id="skill" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <span class="eyebrow" data-i18n="skills.eyebrow">Skill</span>
+        <h2 class="title" id="skills-title" data-i18n-html="skills.title"><span class="t-pieno">Cosa so fare</span><br>E dove si vede</h2>
+      </div>
+      <div class="skills__grid">
+        <div data-reveal>
+          <p class="hint" data-i18n="skills.hint" style="margin-bottom:var(--s-3)">Passa sopra una skill o toccala: si accendono i progetti dove l'ho usata</p>
+          <div class="chips" id="skill-chips"></div>
+          <p class="skills__used" aria-live="polite"></p>
+        </div>
+        <div class="minis" id="skill-minis" data-reveal style="--d:80ms"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. CONTATTI ============ -->
+  <section class="section contact" id="contatti" aria-labelledby="contact-title">
+    <div class="wrap">
+      <img class="contact__avatar" src="img/me/memoji-avatar.png" width="240" height="240" loading="lazy" alt="" data-reveal>
+      <div class="section__head" data-reveal>
+        <span class="eyebrow" data-i18n="contact.eyebrow">Contatti</span>
+        <h2 class="title" id="contact-title" data-i18n-html="contact.title"><span class="t-pieno">Se ti va</span><br>Facciamo due chiacchiere! 👍</h2>
+        <p data-i18n="contact.text">Per un progetto, uno stage o solo per parlare di vecchi Macintosh</p>
+      </div>
+      <div class="btns" data-reveal style="--d:80ms">
+        <button class="btn btn--primary" type="button" data-copy-email data-i18n-attr="aria-label:contact.copyAria">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          zironidesign@gmail.com
+        </button>
+      </div>
+      <p class="contact__alt" data-reveal><a class="link-arrow" href="mailto:zironidesign@gmail.com" data-i18n="contact.mail">Oppure apri la mail</a></p>
+      <div class="socials" data-reveal>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/gian-gabriele-zironi-5238451a9/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn--ghost" href="https://www.instagram.com/zironidesign/" target="_blank" rel="noopener">Instagram @zironidesign</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h2 class="footer__title" data-i18n="footer.explore">Esplora</h2>
+        <ul>
+          <li><a href="#chi-sono" data-i18n="nav.about">Chi sono</a></li>
+          <li><a href="#progetti" data-i18n="nav.projects">Progetti</a></li>
+          <li><a href="#percorso" data-i18n="nav.path">Percorso</a></li>
+          <li><a href="#skill" data-i18n="nav.skills">Skill</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__title" data-i18n="footer.contacts">Contatti</h2>
+        <ul>
+          <li><button type="button" data-copy-email data-i18n-attr="aria-label:contact.copyAria">Email</button></li>
+          <li><a href="https://www.linkedin.com/in/gian-gabriele-zironi-5238451a9/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/zironidesign/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__title" data-i18n="footer.studio">ZRNSTUDIO</h2>
+        <ul>
+          <li><a href="https://zirgiangi.github.io/zrnstudio-stampa-3d/" data-i18n="footer.print">Stampa 3D</a></li>
+          <li data-i18n="footer.place">Pianoro, Bologna</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span data-i18n="footer.copy">© 2026 Gian Gabriele Zironi</span>
+      <span data-i18n="footer.made">Fatto a mano, senza framework</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
